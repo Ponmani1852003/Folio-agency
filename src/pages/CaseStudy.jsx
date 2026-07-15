@@ -477,25 +477,20 @@ export default function CaseStudy() {
 
           {/* Right Background Image */}
           <img
-            src={apply2}
-            alt="Apply Background"
-            className="
-
-        hidden lg:block
-        absolute
-        right-4
-        xl:right-10
-        top-5
-    overflow-visible
-    w-[260px]
-        lg:w-[290px]
-        lg:h-[520px]
-
-        object-cover
-        rounded-[30px]
-        z-20
-    "
-          />
+  src={apply2}
+  alt=""
+  className="
+    hidden lg:block
+    absolute
+    right-0
+    top-6
+    w-[220px]
+    h-[470px]
+    object-cover
+    rounded-[30px]
+    z-10
+  "
+/>
 
           {/* Main Blue Card */}
           <div
@@ -554,13 +549,13 @@ export default function CaseStudy() {
                                 relative
 
                 w-full
-                lg:w-1/2
+                
                 text-center
                 lg:text-left
 
                 mt-12
                 lg:mt-0
-    lg:pr-[300px]
+    
     lg:-ml-16
                 text-white
             "
@@ -572,18 +567,17 @@ export default function CaseStudy() {
 
               <h2
                 className="
-                    mt-6
-
-                    text-4xl
-                    md:text-4xl
-                    lg:text-5xl
-    lg:text-left
-
-                    font-bold
-                    leading-tight
-                "
+    relative
+    z-30
+    mt-6
+    text-4xl
+    md:text-4xl
+    lg:text-5xl
+    font-bold
+    leading-tight
+  "
               >
-                We Are Looking  for Talented Designers
+                We Are Looking for Talented Designers
               </h2>
 
               <button
