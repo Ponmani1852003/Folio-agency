@@ -6,7 +6,7 @@ import icons from "../assets/images/icons.png"
 import bluecase from "../assets/images/bluecase.png";
 import case1 from "../assets/images/case1.png";
 import { HiOutlineArrowRight } from "react-icons/hi";
-import line1 from "../assets/images/pathc.png";
+import line1 from "../assets/images/Pathc.png";
 import iben1 from "../assets/images/iben1.png";
 import iben2 from "../assets/images/iben2.png";
 import case2 from "../assets/images/case2.png";
