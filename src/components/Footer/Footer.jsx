@@ -8,19 +8,9 @@ import logosymbol from "../../assets/images/logosymbol.png";
 
 function Footer() {
     return (
-        <section
-            id="footer"
-            className="max-w-[1296px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12"
-        >
-            {/* Rectangle Container */}
-            <div
-                className="
-    relative
-    w-full
+        <section id="footer"className="max-w-[1296px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12" >
 
-    min-h-[600px]
-    sm:min-h-[700px]
-    md:min-h-[800px]
+            <div className=" relative w-full min-h-[600px] sm:min-h-[700px] md:min-h-[800px]
     lg:min-h-[720px]
 
     rounded-[20px]

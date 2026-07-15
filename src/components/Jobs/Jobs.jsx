@@ -14,7 +14,7 @@ function Jobs() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 md:gap-16 lg:gap-20 items-start">
 
                 {/* LEFT SIDE */}
-                <div className="relative z-10">
+                <div className="relative z-10 flex flex-col items-center lg:items-start text-center lg:text-left">
 
                     {/* Top Label */}
                     <div className="flex items-center gap-3 sm:gap-5">
@@ -64,8 +64,7 @@ function Jobs() {
                 {/* RIGHT SIDE */}
                 <div className="flex flex-col gap-6 lg:gap-8">
                     {/* Card 1 */}
-                    <div className="bg-white rounded-[28px] lg:rounded-[36px] shadow-sm px-6 sm:px-8 md:px-10 py-8 lg:py-10 min-h-[200px] lg:min-h-[220px] flex flex-col justify-center">
-
+                    <div className="bg-white rounded-[28px] lg:rounded-[36px] shadow-sm px-6 sm:px-8 md:px-10 py-8 lg:py-10 min-h-[200px] lg:min-h-[220px] flex flex-col items-center lg:items-start justify-center text-center lg:text-left">
                         <div className="flex items-center gap-3 sm:gap-4 flex-wrap">
 
                             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#232340]">
@@ -93,7 +92,7 @@ function Jobs() {
 
 
                     {/* Card 2 */}
-                    <div className="bg-[#232340] rounded-[28px] lg:rounded-[36px] px-6 sm:px-8 md:px-10 py-8 flex flex-col sm:flex-row items-center justify-between gap-8 min-h-[240px]">
+                    <div className="bg-[#232340] rounded-[28px] lg:rounded-[36px] px-6 sm:px-8 md:px-10 py-8 lg:py-10 min-h-[200px] lg:min-h-[220px] flex flex-col items-center lg:items-start justify-center text-center lg:text-left">
 
                         {/* Left Content */}
                         <div className="flex-1">
@@ -117,7 +116,7 @@ function Jobs() {
 
 
                         {/* Right Image */}
-                        <div className="bg-[#5468E7] rounded-[24px] lg:rounded-[28px] w-[130px] h-[130px] sm:w-[150px] sm:h-[150px] lg:w-[180px] lg:h-[180px] flex items-center justify-center shrink-0">
+                        <div className="bg-[#5468E7] rounded-[24px] lg:rounded-[28px] w-[130px] h-[130px] sm:w-[150px] sm:h-[150px] lg:w-[180px] lg:h-[180px] flex items-center justify-center shrink-0 mt-5">
 
                             <img src={ben3d} alt="Visual Designer" className="w-[100px] sm:w-[120px] lg:w-[150px] h-auto" />
 
@@ -125,8 +124,7 @@ function Jobs() {
 
                     </div>
                     {/* Card 3 */}
-                    <div className="bg-white rounded-[28px] lg:rounded-[36px] shadow-sm px-6 sm:px-8 py-8 lg:py-10 min-h-[200px] lg:min-h-[220px] flex flex-col justify-center">
-
+                    <div className="bg-white rounded-[28px] lg:rounded-[36px] shadow-sm px-6 sm:px-8 md:px-10 py-8 lg:py-10 min-h-[200px] lg:min-h-[220px] flex flex-col items-center lg:items-start justify-center text-center lg:text-left">
                         <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#232340]">
                             Art Director
                         </h2>
@@ -144,7 +142,7 @@ function Jobs() {
 
 
                     {/* Card 4 */}
-                    <div className="bg-white rounded-[28px] lg:rounded-[36px] shadow-sm px-6 sm:px-8 py-8 lg:py-10 min-h-[200px] lg:min-h-[220px] flex flex-col justify-center">
+                    <div className="bg-white rounded-[28px] lg:rounded-[36px] shadow-sm px-6 sm:px-8 md:px-10 py-8 lg:py-10 min-h-[200px] lg:min-h-[220px] flex flex-col items-center lg:items-start justify-center text-center lg:text-left">
 
                         <div className="flex items-center gap-3 sm:gap-4 flex-wrap">
 

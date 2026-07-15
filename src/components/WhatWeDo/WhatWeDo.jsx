@@ -177,7 +177,7 @@ export default function WhatWeDo() {
         </div>
 
 
-        <div className="w-full">
+        <div className="w-full flex flex-col items-center lg:items-start text-center lg:text-left">
 
 
           <div className="flex items-center gap-4">
@@ -190,7 +190,7 @@ export default function WhatWeDo() {
             />
 
 
-            <span className="text-gray-500 text-sm sm:text-base">
+            <span className="text-gray-500 text-lg text-center md:text-start  ">
               03
             </span>
 

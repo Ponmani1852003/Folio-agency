@@ -30,7 +30,7 @@ const Partnerships = () => {
 
 
         {/* Content */}
-        <div className="lg:col-span-1">
+        <div className="lg:col-span-1 text-center lg:text-left">
 
           <span className="text-[#5468E7] text-sm sm:text-base font-semibold">
             02. Famous Projects
@@ -80,7 +80,7 @@ const Partnerships = () => {
 
 
         {/* Text */}
-        <div>
+        <div className="text-center md:text-left">
 
           <p className="text-[#5468E7] uppercase tracking-[2px] text-sm sm:text-base font-semibold">
             Featured Project
@@ -92,7 +92,7 @@ const Partnerships = () => {
           </h2>
 
 
-          <p className="mt-6 text-base sm:text-lg lg:text-xl text-[#606060] leading-8 max-w-md">
+          <p className="mt-6 text-base sm:text-lg lg:text-xl text-[#606060] leading-8 max-w-md mx-auto lg:mx-0 text-center lg:text-left">
             Beautiful library of modular, component-based character illustrations free to use for all your personal or client projects.
           </p>
 
@@ -130,7 +130,7 @@ const Partnerships = () => {
       {/* Bento Vol.2 */}
       <div className="mt-20 lg:mt-28 flex justify-end">
 
-        <div className="w-full lg:w-[480px]">
+        <div className="w-full lg:w-[480px] text-center lg:text-left ">
 
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#232340]">
@@ -167,7 +167,7 @@ const Partnerships = () => {
 
 
 
-          <p className="mt-8 text-base sm:text-lg text-[#606060] leading-8 max-w-md">
+          <p className="mt-8 text-base sm:text-lg text-[#606060] leading-8 max-w-md mx-auto lg:mx-0 text-center lg:text-left">
             Agency is a full-service agency, busy designing and building beautiful digital products, brands, and experiences.
           </p>
 
@@ -178,7 +178,7 @@ const Partnerships = () => {
 
       </div>
       {/* Bento 3D Illustration */}
-      <div className="relative mt-20 lg:mt-28 flex justify-start">
+      <div className="relative mt-20 lg:mt-28 flex justify-start text-center lg:text-left">
 
 
         <div className="w-full lg:w-[480px]">
@@ -218,7 +218,7 @@ const Partnerships = () => {
 
 
 
-          <p className="mt-8 text-base sm:text-lg text-[#606060] leading-8 max-w-md">
+          <p className="mt-8 text-base sm:text-lg text-[#606060] leading-8 max-w-md mx-auto lg:mx-0 text-center lg:text-left">
             Agency is a full-service agency, busy designing and building beautiful digital products, brands, and experiences.
           </p>
 
@@ -238,7 +238,7 @@ const Partnerships = () => {
 
       </div>
       {/* Bento Vol.3 */}
-      <div className="mt-20 lg:mt-28 flex justify-end">
+      <div className="mt-20 lg:mt-28 flex justify-end text-center lg:text-left">
 
         <div className="w-full lg:w-[480px]">
 
@@ -275,7 +275,7 @@ const Partnerships = () => {
 
 
 
-          <p className="mt-8 text-base sm:text-lg text-[#606060] leading-8 max-w-md">
+          <p className="mt-8 text-base sm:text-lg text-[#606060] leading-8 max-w-md mx-auto lg:mx-0 text-center lg:text-left">
             Agency is a full-service agency, busy designing and building beautiful digital products, brands, and experiences.
           </p>
 
@@ -288,7 +288,7 @@ const Partnerships = () => {
 
 
       {/* Sapiens Man */}
-      <div className="mt-20 lg:mt-28 flex justify-start">
+      <div className="mt-20 lg:mt-28 flex justify-start text-center lg:text-left">
 
         <div className="w-full lg:w-[480px]">
 
@@ -325,7 +325,7 @@ const Partnerships = () => {
 
 
 
-          <p className="mt-8 text-base sm:text-lg text-[#606060] leading-8 max-w-md">
+          <p className="mt-8 text-base sm:text-lg text-[#606060] leading-8 max-w-md mx-auto lg:mx-0 text-center lg:text-left">
             Agency is a full-service agency, busy designing and building beautiful digital products, brands, and experiences.
           </p>
 

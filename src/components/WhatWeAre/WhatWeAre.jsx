@@ -157,22 +157,18 @@ export default function WhatWeAre() {
 
 
           {/* Center Content */}
-          <div className="md:col-span-1">
+          {/* Center Content */}
+          <div className="md:col-span-1 flex flex-col items-center md:items-start">
 
-
-            <h3 className="text-2xl sm:text-3xl font-medium leading-snug">
+            <h3 className="text-2xl sm:text-3xl font-medium leading-snug text-center md:text-start">
               A design team building a curated marketplace for UI designers.
             </h3>
 
-
-
-            <p className="text-white/50 mt-5 text-base sm:text-lg leading-8">
+            <p className="text-white/50 mt-5 text-base sm:text-lg leading-8 text-center md:text-start">
               4,404 curated design resources to energize your creative workflow.
               We're a growing family of 334,531 designers and makers from around
               the world.
             </p>
-
-
 
             <Button
               as="a"
@@ -183,7 +179,6 @@ export default function WhatWeAre() {
               Contact Us
             </Button>
 
-
           </div>
 
 
@@ -193,13 +188,13 @@ export default function WhatWeAre() {
           <div className="text-left md:text-right mt-5 md:mt-0">
 
 
-            <h2 className="text-6xl sm:text-7xl lg:text-8xl font-bold leading-none">
+            <h2 className="text-6xl sm:text-7xl lg:text-8xl font-bold leading-none text-center md:text-end">
               28
             </h2>
 
 
 
-            <p className="mt-3 text-white/70 text-base sm:text-lg">
+            <p className="mt-3 text-white/70 text-base sm:text-lg text-center md:text-end">
               Biggest Branding
             </p>
 

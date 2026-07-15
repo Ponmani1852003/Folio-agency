@@ -11,7 +11,7 @@ import iben1 from "../assets/images/iben1.png";
 import iben2 from "../assets/images/iben2.png";
 import case2 from "../assets/images/case2.png";
 import icon2 from "../assets/images/icon2.png";
-import icon3 from "../assets/images/icon3.png";
+import icon3 from "../assets/images/icon3.png"
 import icon4 from "../assets/images/icon4.png";
 import shape1 from "../assets/images/shape1.svg";
 import download from "../assets/images/download.png";
@@ -78,92 +78,68 @@ export default function CaseStudy() {
       >
 
 
-        <div className=" relative z-10  flex flex-col-reverse md:flex-row items-center justify-between ">
-
+        <div className="relative z-10 flex flex-col md:flex-row items-center justify-between">
 
           {/* Left Content */}
-          <div className="w-full md:w-1/2  text-center md:text-left mt-20 md:mt-0">
+          <div className="w-full md:w-1/2 text-center md:text-left mt-0 md:mt-0">
 
-            <div className="flex items-center gap-3">
+            <div className="flex items-center justify-center md:justify-start gap-3">
 
-              <button className="w-10 h-10 sm:w-15 sm:h-15 rounded-full text-black  text-xl flex items-center justify-center">
+              <button className="w-10 h-10 sm:w-15 sm:h-15 hidden md:block rounded-full text-black text-xl flex items-center justify-center">
                 <FaArrowLeft />
               </button>
 
-
-              <button className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500 text-xl text-white flex items-center justify-center">
+              <button className="w-10 h-10 sm:w-12 sm:h-12 hidden md:block pl-3 rounded-full bg-blue-500 text-xl text-white flex items-center justify-center">
                 <FaArrowRight />
               </button>
 
-
             </div>
-            <div className="flex flex-col justify-center">
-              <p className="text-white bg-[#FFBA79] 
-                            tracking-[2px]
-                            rounded-[30px] 
-                            text-20
-                            py-3 
-                            px-5
-                            w-fit
-                            mt-5
-                            mb-5
-                            
-                            flex
-                            ">
+
+            <div className="flex flex-col items-center md:items-start justify-center">
+              <p className="text-white bg-[#FFBA79] tracking-[2px] rounded-[30px] text-20 py-3 px-5 w-fit mt-5 mb-5 flex text-center">
                 Featured Project
               </p>
             </div>
-            <div className="flex flex-row">
-              <h1 className="text-3xl mt-0 md:text-4xl  lg:text-5xl font-bold leading-tight">
-                Bento <span className="text-blue-500 w-8 h-8">.</span>
 
+            <div className="flex flex-row justify-center md:justify-start">
+              <h1 className="text-3xl mt-0 md:text-4xl lg:text-5xl font-bold leading-tight">
+                Bento <span className="text-blue-500 w-8 h-8">.</span>
               </h1>
             </div>
+
             <p className="mt-6 text-gray-500 text-base md:text-lg leading-8 max-w-md mx-auto md:mx-0">
               Agency is a full-service agency, busy designing and building beautiful digital products, brands, and experiences.
             </p>
 
-            <div className="flex flex-cols gap-10  mt-10">
+            <div className="flex flex-cols gap-10 mt-10 justify-center md:justify-start">
               <div>
-                <img src={iben1}
-                  alt="" />
+                <img src={iben1} alt="" />
                 <p className="text-blue-600 mt-5">Global Digital Agency of Record</p>
               </div>
               <div>
                 <img src={iben2} alt="" />
-                <p className="text-blue-600 mt-5 ">5 Years of Digital Marketing Excellence </p>
-
+                <p className="text-blue-600 mt-5">5 Years of Digital Marketing Excellence</p>
               </div>
             </div>
+
           </div>
 
 
-          <div className="w-full md:w-1/2 flex relative justify-center
-                                    items-center">
+          <div className="w-full md:w-1/2 flex relative justify-center items-center mt-10 md:mt-0">
 
             <img
               src={bluecase}
               alt="bluecase"
-
-              className="
-    w-full
-    max-w-[320px]
-    sm:max-w-[420px]
-    md:max-w-[520px]
-    lg:max-w-[620px]
-    h-auto
-    object-contain"
-
+              className="w-full max-w-[320px] sm:max-w-[420px] md:max-w-[520px] lg:max-w-[620px] h-auto object-contain"
             />
 
-
-            <img src={case1}
+            <img
+              src={case1}
               alt=""
               className="absolute w-full max-w-[1174px] h-auto object-contain"
             />
 
           </div>
-
 
         </div>
       </section >
@@ -171,7 +147,7 @@ export default function CaseStudy() {
       {/* overview */}
 
 
-      < section className="max-w-[1296px] mx-auto px-4 md:px-8 lg:px-5 py-24" >
+      <section className="max-w-[1296px] mx-auto px-4 md:px-8 lg:px-5 py-24">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-10">
 
           {/* Left Image */}
@@ -184,7 +160,8 @@ export default function CaseStudy() {
           </div>
 
           {/* Right Content */}
-          <div className="w-full lg:w-1/2 max-w-[500px]">
+          <div className="w-full lg:w-1/2 max-w-[500px] text-center lg:text-left">
+
             <p className="text-[#5468E7] uppercase tracking-[2px] font-semibold">
               <span className="text-gray-500">01.</span> Overview
             </p>
@@ -200,34 +177,35 @@ export default function CaseStudy() {
               🔥 The number of applications and use cases is nearly endless.
             </p>
 
-            <div className="grid grid-cols-1  md:grid-cols-2 mt-5 ml-10 gap-5  ">
+            <div className="grid grid-cols-1 md:grid-cols-2 mt-5 ml-0 lg:ml-10 gap-5 justify-items-center lg:justify-items-start">
 
               {/* Card 1 */}
-              <div className="bg-white rounded-[28px] p-8 w-full max-w-[220px]  shadow-sm border border-gray-100">
+              <div className="bg-white rounded-[28px] p-8 w-full max-w-[220px] shadow-sm border border-gray-100 text-center lg:text-left">
 
                 <img
                   src={icon3}
                   alt="icon"
-                  className="w-14 h-14"
+                  className="w-14 h-14 mx-auto lg:mx-0"
                 />
 
-                <h3 className="mt-8   text-blue-500">
+                <h3 className="mt-8 text-blue-500">
                   Fully Editable
                 </h3>
 
               </div>
 
               {/* Card 2 */}
-              <div className="bg-white rounded-[28px] max-w-[220px] p-8 w-full shadow-sm border border-gray-100">
+              <div className="bg-white rounded-[28px] max-w-[220px] p-8 w-full shadow-sm border border-gray-100 text-center lg:text-left">
 
                 <img
                   src={icon4}
                   alt="icon"
-                  className="w-14 h-14 "
+                  className="w-14 h-14 mx-auto lg:mx-0"
                 />
 
-                <h3 className="mt-8  text-blue-500">
-                  High Resolution                        </h3>
+                <h3 className="mt-8 text-blue-500">
+                  High Resolution
+                </h3>
 
               </div>
 
@@ -235,18 +213,8 @@ export default function CaseStudy() {
 
           </div>
 
-
-
-
-
-
-
         </div>
-
-
-
-
-      </section >
+      </section>
 
 
       <section className="relative max-w-[1296px] mx-auto w-full bg-[#232340] max-h-[1966px] overflow-hidden py-24 lg:py-32">
@@ -385,8 +353,7 @@ export default function CaseStudy() {
 
 
 
-      <section className=" relative w-full max-w-[1296px] mx-auto bg-white py-24 md:py-32">
-
+      <section className="relative w-full max-w-[1296px] mx-auto bg-white py-24 md:py-32">
 
         <img
           src={line1}
@@ -412,7 +379,7 @@ export default function CaseStudy() {
           <div className="flex flex-col lg:flex-row items-center justify-between gap-16">
 
             {/* Left */}
-            <div className="w-full lg:w-1/2">
+            <div className="w-full lg:w-1/2 text-center lg:text-left">
 
               <p className="text-[#5468E7] uppercase tracking-[2px] font-semibold">
                 03. Visual Identity
@@ -423,7 +390,7 @@ export default function CaseStudy() {
                 look & feel.
               </h2>
 
-              <p className="mt-8 text-[#606060] leading-8 max-w-md">
+              <p className="mt-8 text-[#606060] leading-8 max-w-md mx-auto lg:mx-0">
                 Agency is a full-service agency, busy designing and building
                 beautiful digital products, brands and experiences.
               </p>
@@ -445,21 +412,21 @@ export default function CaseStudy() {
 
                 <div className="space-y-8">
 
-                  <div className="flex items-center gap-5">
+                  <div className="flex items-center gap-5 text-center sm:text-left flex-col sm:flex-row">
                     <img src={icon2} alt="" className="w-14 h-14" />
                     <p className="font-semibold text-[#232340]">
                       Auto-updatable Global Styleguide
                     </p>
                   </div>
 
-                  <div className="flex items-center gap-5">
+                  <div className="flex items-center gap-5 text-center sm:text-left flex-col sm:flex-row">
                     <img src={icon3} alt="" className="w-14 h-14" />
                     <p className="font-semibold text-[#232340]">
                       The number of acquisitions and user consistency
                     </p>
                   </div>
 
-                  <div className="flex items-center gap-5">
+                  <div className="flex items-center gap-5 text-center sm:text-left flex-col sm:flex-row">
                     <img src={icon4} alt="" className="w-14 h-14" />
                     <p className="font-semibold text-[#232340]">
                       Auto-updatable Global Styleguide
@@ -469,7 +436,8 @@ export default function CaseStudy() {
                 </div>
 
                 <button className="mt-10 w-full bg-[#5468E7] text-white py-4 rounded-xl font-semibold hover:bg-[#4357d8] duration-300">
-                  Contact Us                                </button>
+                  Contact Us
+                </button>
 
               </div>
 
@@ -557,29 +525,26 @@ export default function CaseStudy() {
 
 
             {/* Left Image */}
-            <div className="flex justify-center w-full lg:w-1/2">
+            {/* Left Image */}
+            <div className="flex flex-col items-center justify-center w-full lg:w-1/2">
 
               <img
                 src={logosymbol1}
                 alt="Logo"
-                className="hidden md:blockw w-5 h-5 sm:mt-5 "
+                className="hidden md:block w-5 h-5 sm:mt-5"
               />
-
 
               <img
                 src={apply}
                 alt="Apply"
                 className="
-                    w-[260px]
-                    sm:w-[340px]
-                    md:w-[430px]
-                    lg:w-[520px]
-                    h-auto
-                "
+        w-[260px]
+        sm:w-[340px]
+        md:w-[430px]
+        lg:w-[520px]
+        h-auto
+    "
               />
-
-
-
 
             </div>
 
@@ -658,7 +623,7 @@ export default function CaseStudy() {
         <div className="max-w-[1296px] mx-auto px-5 sm:px-6 lg:px-8">
 
           {/* Heading */}
-          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+          <div className="flex flex-col items-center md:flex-row md:items-center md:justify-between gap-8 text-center md:text-left">
 
             {/* Left */}
             <div className="max-w-2xl">
@@ -680,62 +645,23 @@ export default function CaseStudy() {
             {/* Right Arrow */}
             <button
               onClick={() => navigate("/case-study")}
-              className="
-            w-16
-            h-16
-            rounded-full
-            bg-[#5468E7]
-            flex
-            items-center
-            justify-center
-            shrink-0
-            hover:scale-105
-            duration-300
-            "
+              className="w-16 h-16 rounded-full bg-[#5468E7] flex items-center justify-center shrink-0 hover:scale-105 duration-300"
             >
-              <HiOutlineArrowRight
-                size={28}
-                className="text-white"
-              />
+              <HiOutlineArrowRight size={28} className="text-white" />
             </button>
 
           </div>
 
           {/* Cards */}
-
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-20">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-20 justify-items-center lg:justify-items-stretch">
 
             {/* Card 1 */}
-
             <div
-              className="group cursor-pointer"
+              className="group cursor-pointer flex flex-col items-center text-center lg:items-start lg:text-left"
               onClick={() => navigate("/case-study")}
             >
 
-              <div className="relative overflow-hidden 
-                            rounded-[28px]
-                                
-            bg-[#FFCE79]
-            
-
-            w-[300px]
-            h-[300px]
-
-            sm:w-[360px]
-            sm:h-[360px]
-
-            md:w-[420px]
-            md:h-[420px]
-
-            lg:w-[480px]
-            lg:h-[480px]
-
-            flex
-            items-end
-            justify-center
-
-            
-                                ">
+              <div className="relative overflow-hidden rounded-[28px] bg-[#FFCE79] w-[300px] h-[300px] sm:w-[360px] sm:h-[360px] md:w-[420px] md:h-[420px] lg:w-[480px] lg:h-[480px] flex items-end justify-center">
 
                 <img
                   src={ben3d}
@@ -743,20 +669,7 @@ export default function CaseStudy() {
                   className="w-full h-auto transition duration-500 group-hover:scale-105"
                 />
 
-                <span
-                  className="
-                absolute
-                top-6
-                left-6
-                bg-[#9A97ED]
-                text-white
-                text-sm
-                font-medium
-                px-5
-                py-2
-                rounded-full
-                "
-                >
+                <span className="absolute top-6 left-6 bg-[#9A97ED] text-white text-sm font-medium px-5 py-2 rounded-full">
                   Featured Project
                 </span>
 
@@ -766,43 +679,19 @@ export default function CaseStudy() {
                 Bento 3D Illustration
               </h3>
 
-              <p className="mt-5 text-[#606060] leading-8">
+              <p className="mt-5 text-[#606060] leading-8 max-w-md">
                 Agency is a full-service agency, busy designing and building beautiful digital products, brands, and experiences.
               </p>
 
             </div>
 
             {/* Card 2 */}
-
             <div
-              className="group cursor-pointer"
+              className="group cursor-pointer flex flex-col items-center text-center lg:items-start lg:text-left"
               onClick={() => navigate("/case-study")}
             >
 
-              <div className="relative overflow-hidden rounded-[28px]
-                                
-            bg-[#CFE8FF]
-            rounded-[32px]
-
-            w-[300px]
-            h-[300px]
-
-            sm:w-[360px]
-            sm:h-[360px]
-
-            md:w-[420px]
-            md:h-[420px]
-
-            lg:w-[480px]
-            lg:h-[480px]
-
-            flex
-            items-end
-            justify-center
-
-            
-                                
-                                ">
+              <div className="relative overflow-hidden rounded-[28px] bg-[#CFE8FF] w-[300px] h-[300px] sm:w-[360px] sm:h-[360px] md:w-[420px] md:h-[420px] lg:w-[480px] lg:h-[480px] flex items-end justify-center">
 
                 <img
                   src={ben3}
@@ -816,7 +705,7 @@ export default function CaseStudy() {
                 Bento Vol.3
               </h3>
 
-              <p className="mt-5 text-[#606060] leading-8">
+              <p className="mt-5 text-[#606060] leading-8 max-w-md">
                 Agency is a full-service agency, busy designing and building beautiful digital products, brands, and experiences.
               </p>
 
@@ -867,7 +756,6 @@ export default function CaseStudy() {
             alt="line"
             className="
         absolute
-
         top-0
         left-1/2
         -translate-x-1/2
@@ -1075,7 +963,8 @@ export default function CaseStudy() {
         left-1/2
         -translate-x-1/2
         -translate-y-1/2
-
+ 
+        hidden 
         w-[90%]
         md:w-[75%]
         lg:w-[60%]
