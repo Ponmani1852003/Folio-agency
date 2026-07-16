@@ -19,11 +19,11 @@ export default function JoinTeam() {
 
 
         {/* Right Background Image */}
-        <img
+        {/* <img
           src={apply2}
           alt="Apply Background"
           className="hidden lg:block absolute right-0 xl:right-10 top-5 w-[240px] xl:w-[260px] h-[460px] xl:h-[520px] object-cover rounded-[30px] overflow-hidden z-20"
-        />
+        /> */}
 
 
         {/* Main Blue Card */}

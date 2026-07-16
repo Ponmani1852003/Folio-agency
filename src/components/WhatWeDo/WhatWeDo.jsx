@@ -137,7 +137,7 @@ export default function WhatWeDo() {
 
 
 
-      <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-dark max-w-2xl leading-tight">
+      <h2 className="text-3xl  lg:text-5xl font-bold text-brand-dark max-w-3xl leading-tight ">
         We Make Designs that Lead and Inspire.
       </h2>
       {/* Services Card */}

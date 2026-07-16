@@ -71,7 +71,7 @@ export default function WhatWeAre() {
 
         </div>
         {/* Main Heading */}
-        <h2 className="mt-8 sm:mt-10 text-3xl sm:text-5xl lg:text-6xl font-semibold leading-tight max-w-3xl">
+        <h2 className="mt-8 sm:mt-10 text-3xl sm:text-5xl lg:text-6xl font-semibold leading-tight max-w-3xl text-center lg:text-start">
           We Make Designs that Lead and Inspire.
         </h2>
 
@@ -158,7 +158,7 @@ export default function WhatWeAre() {
 
           {/* Center Content */}
           {/* Center Content */}
-          <div className="md:col-span-1 flex flex-col items-center md:items-start">
+          <div className="md:col-span-2 lg:col-span-1  flex flex-col  items-center lg:items-start">
 
             <h3 className="text-2xl sm:text-3xl font-medium leading-snug text-center md:text-start">
               A design team building a curated marketplace for UI designers.

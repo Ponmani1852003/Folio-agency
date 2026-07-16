@@ -412,7 +412,7 @@ export default function CaseStudy() {
 
                 <div className="space-y-8">
 
-                  <div className="flex items-center gap-5 text-center sm:text-left flex-col sm:flex-row">
+                  <div className="flex items-center gap-5 text-center sm:text-left flex-col sm:flex-row  ">
                     <img src={icon2} alt="" className="w-14 h-14" />
                     <p className="font-semibold text-[#232340]">
                       Auto-updatable Global Styleguide

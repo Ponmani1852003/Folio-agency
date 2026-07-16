@@ -42,7 +42,7 @@ const Partnerships = () => {
           </h1>
 
 
-          <p className="mt-5 text-base sm:text-lg text-[#606060] leading-8 max-w-md">
+          <p className="mt-5 text-base sm:text-lg text-[#606060] leading-8 lg:max-w-md ">
             Agency is a full-service agency, busy designing and building beautiful digital products, brands, and experiences.
           </p>
 
@@ -92,7 +92,7 @@ const Partnerships = () => {
           </h2>
 
 
-          <p className="mt-6 text-base sm:text-lg lg:text-xl text-[#606060] leading-8 max-w-md mx-auto lg:mx-0 text-center lg:text-left">
+          <p className="mt-6 text-base sm:text-lg lg:text-xl text-[#606060] leading-8 max-w-md mx-auto lg:mx-0 text-center md:text-left">
             Beautiful library of modular, component-based character illustrations free to use for all your personal or client projects.
           </p>
 
